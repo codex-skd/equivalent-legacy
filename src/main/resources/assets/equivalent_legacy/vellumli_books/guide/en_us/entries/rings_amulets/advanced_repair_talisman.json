@@ -1,0 +1,28 @@
+{
+  "name": "Advanced Repair Talisman",
+  "category": "equivalent_legacy:rings_amulets",
+  "icon": "equivalent_legacy:advanced_repair_talisman",
+  "sort_num": 17,
+  "pages": [
+    {
+      "type": "vellumli:spotlight",
+      "item": "equivalent_legacy:advanced_repair_talisman"
+    },
+    {
+      "type": "vellumli:crafting",
+      "recipe": "equivalent_legacy:advanced_repair_talisman"
+    },
+    {
+      "type": "vellumli:text",
+      "text": "The $(l)Advanced Repair Talisman$() is the fast version of the $(l:rings_amulets/repair_talisman)Repair Talisman$(). It uses the same model and texture, but glows with an enchantment shimmer. Its recipe follows the same pattern as the basic talisman, except that $(l)every slot needs 5 items$(), for 45 items in total."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(l)Hidden abilities$()$(br)$(li)By default, every 10 seconds it repairs one durability point on every damaged, repairable item you carry.$(li)Each point costs a $(l)fixed 4 EMC$(), taken from a Klein Star or collector fuel in your inventory or Curios/Regalia slots. If no EMC is available, that item is simply not repaired.$(li)It fits the same belt curio slot as the basic talisman and has the same restrictions (no mode items, no attacking weapon while swinging).$(li)It also works inside an Alchemical Bag. On a pedestal it repairs nearby players' gear and charges each player's own EMC sources; inside an Alchemical Chest there is no player to pay, so it repairs for free there."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(l)Server settings:$() server.cooldown.player.repair (default 10 seconds) and server.cooldown.pedestal.repair (default 2 seconds). Set balance.repair.advancedConsumesEmc to false to make it repair for free at full speed; the 4 EMC cost is not affected by balance.effectEmcMultiplier."
+    }
+  ]
+}

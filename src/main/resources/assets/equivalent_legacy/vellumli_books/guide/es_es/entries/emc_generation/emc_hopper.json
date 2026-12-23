@@ -1,0 +1,24 @@
+{
+  "name": "Tolva de filtrado EMC",
+  "category": "equivalent_legacy:emc_generation",
+  "icon": "equivalent_legacy:emc_hopper",
+  "sort_num": 9,
+  "pages": [
+    {
+      "type": "vellumli:spotlight",
+      "item": "equivalent_legacy:emc_hopper"
+    },
+    {
+      "type": "vellumli:crafting",
+      "recipe": "equivalent_legacy:emc_hopper"
+    },
+    {
+      "type": "vellumli:text",
+      "text": "La $(l)Tolva de filtrado EMC$() funciona como una tolva vanilla: misma forma, orientación, bloqueo por redstone, 5 ranuras, enfriamiento y velocidad de transferencia. La diferencia es que $(l)solo acepta objetos con valor de EMC$(): los aspira del contenedor de arriba o de las entidades de objeto y los empuja al contenedor al que apunta."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "Los objetos sin EMC se rechazan en todas las vías de inserción: tolvas, tuberías, dispensadores y entidades de objeto no pueden meterlos.$(br2)$(l)Cómo conseguirla:$() 8 de Combustible Mobius alrededor de 1 tolva vanilla dan 1 tolva de filtrado.$(br2)$(l)Úsala$() encima de un cofre que solo deba guardar objetos con EMC, o apuntando a un $(l:emc_generation/entropy_sinks)Sumidero de Entropía$() para alimentarlo solo con objetos con EMC. No la pongas debajo del sumidero para recoger los objetos sin EMC: eso solo funciona con una tolva vanilla."
+    }
+  ]
+}

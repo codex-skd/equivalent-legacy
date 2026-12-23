@@ -1,0 +1,36 @@
+{
+  "type": "equivalent_legacy:crafting_shaped_counted",
+  "category": "equipment",
+  "group": "equivalent_legacy:advanced_repair_talisman",
+  "key": {
+    "H": {
+      "ingredient": "equivalent_legacy:high_covalence_dust",
+      "count": 5
+    },
+    "L": {
+      "ingredient": "equivalent_legacy:low_covalence_dust",
+      "count": 5
+    },
+    "M": {
+      "ingredient": "equivalent_legacy:medium_covalence_dust",
+      "count": 5
+    },
+    "P": {
+      "ingredient": "minecraft:paper",
+      "count": 5
+    },
+    "S": {
+      "ingredient": "#c:strings",
+      "count": 5
+    }
+  },
+  "pattern": [
+    "LMH",
+    "SPS",
+    "HML"
+  ],
+  "result": {
+    "count": 1,
+    "id": "equivalent_legacy:advanced_repair_talisman"
+  }
+}

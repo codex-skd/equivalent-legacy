@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vellumli"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "equivalent_legacy:low_covalence_dust"
+  ],
+  "result": {
+    "count": 1,
+    "id": "vellumli:guide_book",
+    "components": {
+      "vellumli:book": "equivalent_legacy:guide"
+    }
+  }
+}
