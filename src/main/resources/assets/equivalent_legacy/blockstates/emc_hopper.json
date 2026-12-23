@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "equivalent_legacy:block/emc_hopper"
+    },
+    "facing=east": {
+      "model": "equivalent_legacy:block/emc_hopper_side",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "equivalent_legacy:block/emc_hopper_side"
+    },
+    "facing=south": {
+      "model": "equivalent_legacy:block/emc_hopper_side",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "equivalent_legacy:block/emc_hopper_side",
+      "y": 270
+    }
+  }
+}

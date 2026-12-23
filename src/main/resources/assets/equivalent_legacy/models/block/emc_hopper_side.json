@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/hopper_side",
+  "textures": {
+    "particle": "equivalent_legacy:block/emc_hopper_outside",
+    "top": "equivalent_legacy:block/emc_hopper_top",
+    "side": "equivalent_legacy:block/emc_hopper_outside",
+    "inside": "equivalent_legacy:block/emc_hopper_inside"
+  }
+}

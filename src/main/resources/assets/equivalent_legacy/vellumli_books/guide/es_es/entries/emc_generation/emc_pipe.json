@@ -1,0 +1,32 @@
+{
+  "name": "Tubería de EMC",
+  "category": "equivalent_legacy:emc_generation",
+  "icon": "equivalent_legacy:emc_pipe",
+  "sort_num": 8,
+  "pages": [
+    {
+      "type": "vellumli:spotlight",
+      "item": "equivalent_legacy:emc_pipe"
+    },
+    {
+      "type": "vellumli:crafting",
+      "recipe": "equivalent_legacy:emc_pipe"
+    },
+    {
+      "type": "vellumli:text",
+      "text": "La $(l)Tubería de EMC$() es la única tubería de este mod, y el EMC solo se mueve entre bloques $(l)contiguos$(): directamente, o a través de estas tuberías. Se conecta sola por las 6 caras, tanto a otras tuberías como a cualquier bloque que almacene EMC (colector, relé, condensador, sumidero de entropía, condensador estelar), y su modelo se dobla y une automáticamente: recta, esquina, T, cruz o vertical.$(br2)$(l)Cómo conseguirla:$() 8 lingotes de hierro alrededor de 1 polvo de redstone en el centro, lo que da 8 tuberías."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(l)Cómo mueve el EMC:$()$(br2)$(li)Almacena hasta $(l)100,000 EMC$() y transfiere hasta $(l)50,000 EMC por tick$().$(li)Empuja el EMC a cualquier vecino que lo acepte, repartiéndolo a partes iguales, y nunca lo devuelve por la cara por donde lo recibió.$(li)Entre dos tuberías, el EMC solo fluye hacia la tubería que está menos llena, así que las cadenas largas no oscilan.$(li)Los demás bloques no pueden extraer EMC de una tubería; el EMC solo se empuja."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(l)Modos de cara:$() por defecto cada cara es $(l)Normal$() (recibe y entrega). Con la $(l:emc_generation/emc_wrench)Llave de EMC$() puedes poner cada cara de una tubería en un modo distinto:$(br2)$(li)$(l)Entrada:$() la cara solo recibe EMC. Muestra un anillo brillante $(l)cian$().$(li)$(l)Salida:$() la cara solo entrega EMC. Muestra un anillo brillante $(l)naranja$().$(li)$(l)Desactivada:$() la cara queda cortada: no se dibuja el brazo y no pasa EMC por ella."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "Así decides exactamente por qué lado se alimenta una cadena y por cuál entrega, y puedes aislar un ramal de una máquina a la que no quieres alimentar.$(br2)$(l)Montajes típicos:$() un $(l:emc_generation/entropy_sinks)Sumidero de Entropía$() alimentando un relé a través de tuberías, o un colector alimentando un $(l:emc_generation/stellar_condenser)Condensador Estelar$().$(br2)Jade (si está instalado) muestra el EMC almacenado en cada tubería y el modo de la cara que estás mirando."
+    }
+  ]
+}

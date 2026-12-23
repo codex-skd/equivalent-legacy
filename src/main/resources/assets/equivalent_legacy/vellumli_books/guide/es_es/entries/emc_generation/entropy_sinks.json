@@ -1,0 +1,52 @@
+{
+  "name": "Sumideros de entropía",
+  "category": "equivalent_legacy:emc_generation",
+  "icon": "equivalent_legacy:entropy_sink",
+  "sort_num": 4,
+  "pages": [
+    {
+      "type": "vellumli:spotlight",
+      "item": "equivalent_legacy:entropy_sink"
+    },
+    {
+      "type": "vellumli:spotlight",
+      "item": "equivalent_legacy:entropy_sink_dark"
+    },
+    {
+      "type": "vellumli:spotlight",
+      "item": "equivalent_legacy:entropy_sink_red"
+    },
+    {
+      "type": "vellumli:crafting",
+      "recipe": "equivalent_legacy:entropy_sink"
+    },
+    {
+      "type": "vellumli:crafting",
+      "recipe": "equivalent_legacy:entropy_sink_dark"
+    },
+    {
+      "type": "vellumli:crafting",
+      "recipe": "equivalent_legacy:entropy_sink_red"
+    },
+    {
+      "type": "vellumli:text",
+      "text": "A pesar del nombre, un $(l)Sumidero de Entropía genera EMC$(): quema objetos con un valor de EMC y envía el resultado a los bloques vecinos. Es la alternativa automatizada a quemar objetos a mano en una mesa.$(br2)$(l)Cómo conseguirlos:$()$(br2)$(li)Básico: 4 obsidiana, 4 diamante y 1 horno.$(li)Oscuro: 8 de piedra luminosa, 1 Materia Oscura y 1 Sumidero de Entropía.$(li)Rojo: 8 de piedra luminosa, 1 Materia Roja y 1 Sumidero de Entropía Oscuro."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(l)Cómo usarlos:$() coloca uno e introduce objetos por cualquier cara. También puedes mantenerlo abastecido automáticamente con una tolva o con el inyector de objetos de otro mod. Cada cierto tiempo quema un lote y envía el EMC a lo que lo acepte a su lado, como una $(l:emc_generation/emc_pipe)Tubería de EMC$() o un relé.$(br2)$(l)Paso directo:$() si el bloque directamente debajo del sumidero es una tolva vanilla, los objetos sin EMC que llegan mediante automatización pasan directamente a esa tolva en vez de ser rechazados; los objetos con EMC se siguen quemando en el sumidero como siempre."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(l)Su interfaz:$() al hacer clic derecho se abre un menú con $(l)9 ranuras de objetos$() donde solo se aceptan objetos quemables, una barra de EMC que muestra $(l)almacenado / máximo$(), el nivel, el dueño y sus estadísticas de quemado (ritmo de quemado, máximo de objetos por quemado e intervalo de quemado).$(br2)No necesitas ninguna tolva para usarlo: puedes meter los objetos a mano desde este menú. La tolva solo sirve para automatizar la entrada o, colocada justo debajo, para recoger los objetos sin EMC.$(br2)Un comparador de redstone adyacente lee el nivel de EMC almacenado, y Jade (si está instalado) muestra el EMC almacenado."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(l)Niveles$()$(br2)$(li)$(l)Básico:$() quema 1 objeto por segundo, 50,000 de búfer de EMC.$(li)$(l)Oscuro:$() quema 4 objetos cada 0.75 segundos, 200,000 de búfer.$(li)$(l)Rojo:$() quema 16 objetos cada 0.5 segundos, 1,000,000 de búfer.$(br2)$(l)Habilidades ocultas$()"
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(li)Cuanto más rápido quemas, menos eficiente se vuelve: a partir de unos 1,000 EMC por segundo el rendimiento baja hasta un mínimo, así que un solo sumidero no se puede llevar al infinito.$(li)Se ignoran los objetos con un nombre personalizado, un contenedor con botín o una caja shulker.$(li)Quemar un objeto también se lo enseña a su dueño si está conectado.$(li)Nunca acepta EMC de otros bloques; es una fuente pura.$(br2)$(l)Ajustes del servidor:$() la generación se escala con balance.emc.generationMultiplier y el mínimo de eficiencia con balance.entropySinks.efficiencyFloor."
+    }
+  ]
+}

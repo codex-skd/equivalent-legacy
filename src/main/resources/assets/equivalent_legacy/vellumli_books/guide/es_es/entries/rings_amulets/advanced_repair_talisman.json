@@ -1,0 +1,28 @@
+{
+  "name": "Talismán de Reparación Avanzado",
+  "category": "equivalent_legacy:rings_amulets",
+  "icon": "equivalent_legacy:advanced_repair_talisman",
+  "sort_num": 17,
+  "pages": [
+    {
+      "type": "vellumli:spotlight",
+      "item": "equivalent_legacy:advanced_repair_talisman"
+    },
+    {
+      "type": "vellumli:crafting",
+      "recipe": "equivalent_legacy:advanced_repair_talisman"
+    },
+    {
+      "type": "vellumli:text",
+      "text": "El $(l)Talismán de Reparación Avanzado$() es la versión rápida del $(l:rings_amulets/repair_talisman)Talismán de Reparación$(). Usa el mismo modelo y la misma textura, pero brilla con un destello de encantamiento. Su receta sigue el mismo patrón que el talismán básico, salvo que $(l)cada ranura necesita 5 objetos$(), 45 en total."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(l)Habilidades ocultas$()$(br)$(li)Por defecto, cada 10 segundos repara un punto de durabilidad de cada objeto reparable y dañado que lleves.$(li)Cada punto cuesta $(l)4 EMC fijos$(), tomados de una Estrella de Klein o de combustible de colector en tu inventario o en las ranuras Curios/Regalia. Si no hay EMC disponible, ese objeto simplemente no se repara.$(li)Encaja en la misma ranura de curio de cinturón que el talismán básico y tiene las mismas restricciones (nada de objetos con modos ni el arma de ataque mientras atacas).$(li)También funciona dentro de una Bolsa Alquímica. En un pedestal repara el equipo de los jugadores cercanos y cobra el EMC de cada jugador; dentro de un Cofre Alquímico no hay jugador que pague, así que allí repara gratis."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(l)Ajustes del servidor:$() server.cooldown.player.repair (10 segundos por defecto) y server.cooldown.pedestal.repair (2 segundos por defecto). Pon balance.repair.advancedConsumesEmc en false para que repare gratis a toda velocidad; el coste de 4 EMC no se ve afectado por balance.effectEmcMultiplier."
+    }
+  ]
+}
