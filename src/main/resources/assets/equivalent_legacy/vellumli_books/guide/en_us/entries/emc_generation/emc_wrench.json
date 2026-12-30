@@ -1,0 +1,24 @@
+{
+  "name": "EMC Wrench",
+  "category": "equivalent_legacy:emc_generation",
+  "icon": "equivalent_legacy:emc_wrench",
+  "sort_num": 9,
+  "pages": [
+    {
+      "type": "vellumli:spotlight",
+      "item": "equivalent_legacy:emc_wrench"
+    },
+    {
+      "type": "vellumli:crafting",
+      "recipe": "equivalent_legacy:emc_wrench"
+    },
+    {
+      "type": "vellumli:text",
+      "text": "The $(l)EMC Wrench$() configures the faces of an $(l:emc_generation/emc_pipe)EMC Pipe$(). $(l)Right-click$() a pipe to cycle the mode of the face you are pointing at: $(l)Normal$(), $(l)Input$(), $(l)Output$() and $(l)Disabled$(). $(l)Shift + right-click$() cycles backwards."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(l)How to get it:$() an iron ingot, a redstone dust and a Mobius Fuel placed on a diagonal of the crafting grid.$(br2)$(l)Which face?$() If you click one of the pipe's arms, that arm is the one that changes. If you click the central core, the face you clicked changes. The chosen face and its new mode are shown above the hotbar.$(br2)A face can only be changed while it is connected to something, or while it is disabled. Input faces glow $(l)cyan$() and output faces glow $(l)orange$()."
+    }
+  ]
+}

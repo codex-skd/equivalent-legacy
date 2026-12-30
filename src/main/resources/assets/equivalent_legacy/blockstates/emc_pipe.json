@@ -1,0 +1,168 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_core"
+      }
+    },
+    {
+      "when": {
+        "north": "normal|input|output"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_arm"
+      }
+    },
+    {
+      "when": {
+        "north": "input"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_ring_input"
+      }
+    },
+    {
+      "when": {
+        "north": "output"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_ring_output"
+      }
+    },
+    {
+      "when": {
+        "south": "normal|input|output"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "input"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_ring_input",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "output"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_ring_output",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "east": "normal|input|output"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "input"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_ring_input",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "output"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_ring_output",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "west": "normal|input|output"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "input"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_ring_input",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "output"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_ring_output",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "normal|input|output"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "up": "input"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_ring_input",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "up": "output"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_ring_output",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "down": "normal|input|output"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "down": "input"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_ring_input",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "down": "output"
+      },
+      "apply": {
+        "model": "equivalent_legacy:block/emc_pipe_ring_output",
+        "x": 90
+      }
+    }
+  ]
+}
