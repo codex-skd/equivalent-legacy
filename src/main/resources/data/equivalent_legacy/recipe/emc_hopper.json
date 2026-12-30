@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": { "item": "minecraft:hopper" },
+    "M": { "item": "equivalent_legacy:mobius_fuel" }
+  },
+  "pattern": [
+    "MMM",
+    "MHM",
+    "MMM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "equivalent_legacy:emc_hopper"
+  }
+}

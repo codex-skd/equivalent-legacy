@@ -1,0 +1,32 @@
+{
+  "name": "EMC Pipe",
+  "category": "equivalent_legacy:emc_generation",
+  "icon": "equivalent_legacy:emc_pipe",
+  "sort_num": 8,
+  "pages": [
+    {
+      "type": "vellumli:spotlight",
+      "item": "equivalent_legacy:emc_pipe"
+    },
+    {
+      "type": "vellumli:crafting",
+      "recipe": "equivalent_legacy:emc_pipe"
+    },
+    {
+      "type": "vellumli:text",
+      "text": "The $(l)EMC Pipe$() is the only pipe in this mod, and EMC only ever moves between $(l)adjacent$() blocks: directly, or through these pipes. It connects by itself on all 6 faces, both to other pipes and to any block that stores EMC (collector, relay, condenser, entropy sink, stellar condenser), and its model bends and joins automatically: straight, corner, T, cross or vertical.$(br2)$(l)How to get it:$() 8 iron ingots around 1 redstone dust in the centre, which yields 8 pipes."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(l)How it moves EMC:$()$(br2)$(li)It stores up to $(l)100,000 EMC$() and transfers up to $(l)50,000 EMC per tick$().$(li)It pushes EMC to any neighbour that accepts it, splitting it evenly, and never sends it back through the face it received it from.$(li)Between two pipes, EMC only flows toward the pipe that is less full, so long chains do not oscillate.$(li)Other blocks cannot pull EMC out of a pipe; EMC is only pushed."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(l)Face modes:$() by default every face is $(l)Normal$() (it receives and delivers). With the $(l:emc_generation/emc_wrench)EMC Wrench$() you can set each face of a pipe to a different mode:$(br2)$(li)$(l)Input:$() the face only receives EMC. It shows a $(l)cyan$() glowing ring.$(li)$(l)Output:$() the face only delivers EMC. It shows an $(l)orange$() glowing ring.$(li)$(l)Disabled:$() the face is cut off: no arm is drawn and no EMC passes through it."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "This lets you decide exactly which side feeds a chain and which side delivers, and keep a branch isolated from a machine you do not want to feed.$(br2)$(l)Typical setups:$() an $(l:emc_generation/entropy_sinks)Entropy Sink$() feeding a relay through pipes, or a collector feeding a $(l:emc_generation/stellar_condenser)Stellar Condenser$().$(br2)WTHIT (if installed) shows the EMC stored in each pipe and the mode of the face you are looking at."
+    }
+  ]
+}

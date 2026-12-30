@@ -1,0 +1,24 @@
+{
+  "name": "Llave de EMC",
+  "category": "equivalent_legacy:emc_generation",
+  "icon": "equivalent_legacy:emc_wrench",
+  "sort_num": 9,
+  "pages": [
+    {
+      "type": "vellumli:spotlight",
+      "item": "equivalent_legacy:emc_wrench"
+    },
+    {
+      "type": "vellumli:crafting",
+      "recipe": "equivalent_legacy:emc_wrench"
+    },
+    {
+      "type": "vellumli:text",
+      "text": "La $(l)Llave de EMC$() configura las caras de una $(l:emc_generation/emc_pipe)Tubería de EMC$(). $(l)Clic derecho$() sobre una tubería cambia el modo de la cara a la que apuntas: $(l)Normal$(), $(l)Entrada$(), $(l)Salida$() y $(l)Desactivada$(). $(l)Mayús + clic derecho$() cambia hacia atrás."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(l)Cómo conseguirla:$() un lingote de hierro, un polvo de redstone y un Combustible Mobius colocados en una diagonal de la cuadrícula de fabricación.$(br2)$(l)¿Qué cara?$() Si pulsas uno de los brazos de la tubería, cambia ese brazo. Si pulsas el núcleo central, cambia la cara que has pulsado. La cara elegida y su nuevo modo aparecen sobre la barra de objetos.$(br2)Una cara solo se puede cambiar mientras está conectada a algo, o mientras está desactivada. Las caras de entrada brillan en $(l)cian$() y las de salida en $(l)naranja$()."
+    }
+  ]
+}

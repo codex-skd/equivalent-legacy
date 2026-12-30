@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "R": { "item": "minecraft:redstone" },
+    "M": { "item": "equivalent_legacy:mobius_fuel" }
+  },
+  "pattern": [
+    "I  ",
+    " R ",
+    "  M"
+  ],
+  "result": {
+    "count": 1,
+    "id": "equivalent_legacy:emc_wrench"
+  }
+}

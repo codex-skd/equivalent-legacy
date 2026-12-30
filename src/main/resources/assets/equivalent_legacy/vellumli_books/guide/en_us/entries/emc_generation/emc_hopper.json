@@ -1,0 +1,24 @@
+{
+  "name": "EMC Filter Hopper",
+  "category": "equivalent_legacy:emc_generation",
+  "icon": "equivalent_legacy:emc_hopper",
+  "sort_num": 9,
+  "pages": [
+    {
+      "type": "vellumli:spotlight",
+      "item": "equivalent_legacy:emc_hopper"
+    },
+    {
+      "type": "vellumli:crafting",
+      "recipe": "equivalent_legacy:emc_hopper"
+    },
+    {
+      "type": "vellumli:text",
+      "text": "The $(l)EMC Filter Hopper$() works like a vanilla hopper: same shape, facing, redstone lock, 5 slots, cooldown and transfer speed. The difference is that it $(l)only accepts items with an EMC value$(): it pulls them from the container above or from item entities, and pushes them into the container it faces.$(br2)Items without EMC are rejected on every insertion path: hoppers, pipes, dispensers and item entities cannot put them in."
+    },
+    {
+      "type": "vellumli:text",
+      "text": "$(l)How to get it:$() 8 Mobius Fuel around 1 vanilla hopper gives 1 filter hopper.$(br2)$(l)Use it$() above a chest that should only store EMC items, or pointing into an $(l:emc_generation/entropy_sinks)Entropy Sink$() to feed it only with EMC items. Do not place it below the sink to collect items without EMC: that only works with a vanilla hopper."
+    }
+  ]
+}

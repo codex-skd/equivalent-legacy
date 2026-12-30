@@ -1,0 +1,133 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "equivalent_legacy:block/emc_pipe_ring_input",
+    "ring": "equivalent_legacy:block/emc_pipe_ring_input"
+  },
+  "elements": [
+    {
+      "from": [4, 11, 0],
+      "to": [12, 12, 1.5],
+      "light_emission": 15,
+      "faces": {
+        "down": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        },
+        "up": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        },
+        "north": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        },
+        "south": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        },
+        "west": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        },
+        "east": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        }
+      }
+    },
+    {
+      "from": [4, 4, 0],
+      "to": [12, 5, 1.5],
+      "light_emission": 15,
+      "faces": {
+        "down": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        },
+        "up": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        },
+        "north": {
+          "uv": [0, 14, 16, 16],
+          "texture": "#ring"
+        },
+        "south": {
+          "uv": [0, 14, 16, 16],
+          "texture": "#ring"
+        },
+        "west": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        },
+        "east": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        }
+      }
+    },
+    {
+      "from": [4, 5, 0],
+      "to": [5, 11, 1.5],
+      "light_emission": 15,
+      "faces": {
+        "down": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        },
+        "up": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        },
+        "north": {
+          "uv": [0, 2, 2, 14],
+          "texture": "#ring"
+        },
+        "south": {
+          "uv": [0, 2, 2, 14],
+          "texture": "#ring"
+        },
+        "west": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        },
+        "east": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        }
+      }
+    },
+    {
+      "from": [11, 5, 0],
+      "to": [12, 11, 1.5],
+      "light_emission": 15,
+      "faces": {
+        "down": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        },
+        "up": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        },
+        "north": {
+          "uv": [14, 2, 16, 14],
+          "texture": "#ring"
+        },
+        "south": {
+          "uv": [14, 2, 16, 14],
+          "texture": "#ring"
+        },
+        "west": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        },
+        "east": {
+          "uv": [0, 0, 16, 2],
+          "texture": "#ring"
+        }
+      }
+    }
+  ]
+}
